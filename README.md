@@ -11,7 +11,7 @@ Walk-forward over six out-of-sample seasons (1999/00 to 2004/05, 57,906 runners)
 | Fundamentals only | 0.26459 | +0.0286 [+0.0269, +0.0305], clearly worse |
 | Fundamentals + market blend | 0.23573 | -0.0002 [-0.0005, +0.0001], no significant gain |
 
-(Lower log loss is better.) Blend betting at quarter Kelly: ROI -5% [-24%, +13%]. Details in [code/results/REPORT.md](code/results/REPORT.md).
+(Lower log loss is better.) Blend betting at quarter Kelly: ROI -5% [-24%, +13%]. A market-only Kelly run shows +16% on 188 bets in 18 races, interval -37% to +66%: noise, not an edge. Details in [code/results/REPORT.md](code/results/REPORT.md).
 
 ```
 cd code
